@@ -19,7 +19,7 @@ const EmojiCard = ({ emojiInfo }) => {
 
   return (
     <div className="c-card flex items-center gap-3 py-8px pl-10px pr-5px">
-      <div className="cursor-pointer text-30px" onClick={copyEmoji}>
+      <div className="cursor-pointer text-4xl" onClick={copyEmoji}>
         {emoji}
       </div>
 
