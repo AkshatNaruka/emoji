@@ -45,12 +45,6 @@ body.dark input[type="text"] {
   color: #fff;
 }
 
-/* Light theme */
-body.light input[type="text"] {
-  background-color: #f0f0f0;
-  color: #000000;
-}
-
 input[type="text"]::placeholder {
   color: #999;
 }

@@ -1,8 +1,6 @@
 // src/components/Navbar.js
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faSun, faMoon } from '@fortawesome/free-solid-svg-icons';
 
 const Navbar = () => {
   const [theme, setTheme] = useState('dark');
@@ -10,10 +8,6 @@ const Navbar = () => {
   useEffect(() => {
     document.body.className = theme;
   }, [theme]);
-
-  const toggleTheme = () => {
-    setTheme(theme === 'light' ? 'dark' : 'light');
-  };
 
   return (
     <nav className="flex justify-between items-center p-4 bg-gray-900 text-white shadow-md">
