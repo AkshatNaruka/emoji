@@ -6,19 +6,12 @@
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  transition: background-color 0.3s, color 0.3s;
 }
 
 /* Dark theme (default) */
 body.dark {
   background-color: #121212;
   color: #ffffff;
-}
-
-/* Light theme */
-body.light {
-  background-color: #f0f0f0;
-  color: #000000;
 }
 
 .container {

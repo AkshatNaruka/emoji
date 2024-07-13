@@ -22,12 +22,6 @@ const Navbar = () => {
       </div>
       <div className="flex gap-4">
         <Link to='/ai-emoji' className="bg-gray-800 text-white rounded-md px-4 py-2 hover:bg-gray-700 transition-colors duration-300">AI Emoji</Link>
-        <button
-          onClick={toggleTheme}
-          className="bg-gray-800 text-white rounded-md px-4 py-2 hover:bg-gray-700 transition-colors duration-100"
-        >
-          <FontAwesomeIcon icon={theme === 'light' ? faMoon : faSun} />
-        </button>
       </div>
     </nav>
   );
